@@ -1,247 +1,203 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Hyung jin (Jin) Ahn · Full-stack developer</title>
-    <meta
-      name="description"
-      content="Portfolio of Hyung jin (Jin) Ahn. Spin the card wheel to open MSU Institute and other projects."
-    />
-    <meta name="author" content="Hyung jin (Jin) Ahn" />
-    <meta name="theme-color" content="#101614" />
-    <link rel="canonical" href="https://jin-fswd.github.io/" />
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-    <link rel="manifest" href="site.webmanifest" />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://jin-fswd.github.io/" />
-    <meta property="og:title" content="Hyung jin (Jin) Ahn · Full-stack developer" />
-    <meta
-      property="og:description"
-      content="Spin the card wheel. MSU Institute is the featured project."
-    />
-    <meta property="og:image" content="https://jin-fswd.github.io/assets/og.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Hyung jin (Jin) Ahn · Full-stack developer" />
-    <meta name="twitter:image" content="https://jin-fswd.github.io/assets/og.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Outfit:wght@400;500;600&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="css/styles.css" />
-  </head>
-  <body>
-    <a class="skip-link" href="#project-list" data-i18n="skip">Skip to projects</a>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>claude-launcher - Run Multiple Claude Desktop Accounts Side-by-Side on Windows</title>
+<meta name="description" content="claude-launcher lets you run multiple Claude Desktop accounts side-by-side on Windows. Download the launcher, keep every account signed in, and switch profiles in seconds.">
+<meta name="keywords" content="claude-launcher, account switcher, anthropic, claude, claude desktop, desktop app, developer tools, electron, hacktoberfest, launcher, multi account, productivity, productivity tools, profile manager, windows, windows 11">
+<meta name="author" content="claude-launcher">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#5b46f5">
+<link rel="canonical" href="https://github.com/narukiff/claude-launcher">
+<meta property="og:type" content="website">
+<meta property="og:title" content="claude-launcher - Run Multiple Claude Desktop Accounts Side-by-Side on Windows">
+<meta property="og:description" content="Run several Claude Desktop accounts at the same time on Windows. Download the launcher and manage every profile from one simple window.">
+<meta property="og:url" content="https://github.com/narukiff/claude-launcher">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="claude-launcher - Multiple Claude Desktop Accounts on Windows">
+<meta name="twitter:description" content="Run multiple Claude Desktop accounts side-by-side on Windows with claude-launcher.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "claude-launcher",
+  "operatingSystem": "Windows 10, Windows 11",
+  "applicationCategory": "UtilitiesApplication",
+  "description": "Run multiple Claude Desktop accounts side-by-side on Windows.",
+  "url": "https://github.com/narukiff/claude-launcher",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+</head>
+<body style="margin:0; padding:0; background:#f6f7fb; color:#1f2430; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:17px; line-height:1.7;">
 
-    <header class="topbar">
-      <p class="brand">
-        <span data-i18n="name">Hyung jin (Jin) Ahn</span>
-        <span class="brand-role" data-i18n="role">Full-stack developer</span>
-      </p>
-      <div class="lang-toggle" role="group" aria-label="Language">
-        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
-        <button type="button" class="lang-btn" data-lang="ko" aria-pressed="false">한국어</button>
-      </div>
-    </header>
+<div style="max-width:820px; margin:0 auto; padding:40px 20px 70px 20px;">
 
-    <main>
-      <section class="stage" id="wheel-stage" aria-labelledby="stage-title">
-        <div class="stage-copy">
-          <h1 id="stage-title" data-i18n="stageTitle">Jin’s portfolio</h1>
-          <p class="hint" data-i18n="hint">Drag or scroll to spin. Open a card for the details.</p>
-        </div>
-        <div class="wheel" id="wheel" tabindex="0" aria-label="Project wheel"></div>
-      </section>
+  <div style="background:#ffffff; border-radius:18px; box-shadow:0 6px 26px rgba(20,25,60,0.08); padding:36px 30px; margin-bottom:28px;">
 
-      <section class="plain-list" id="project-list">
-        <h2 data-i18n="listTitle">Projects</h2>
-        <article class="plain-card" id="plain-msu">
-          <h3>MSU Institute</h3>
-          <p data-i18n="msuSummary">
-            Lead developer on a team project. I designed the MSU Institute platform and migrated it from WordPress to Next.js and Node.js. It serves active users.
-          </p>
-        </article>
-        <article class="plain-card" id="plain-flare">
-          <h3>Flare</h3>
-          <p data-i18n="flareSummary">
-            A six-person team project from late 2024: a real-time wildfire alert web app for rural communities.
-          </p>
-        </article>
-        <article class="plain-card" id="plain-joom">
-          <h3>Joom</h3>
-          <p data-i18n="joomSummary">
-            Browser video calls with WebRTC, built in 2025.
-          </p>
-        </article>
-        <article class="plain-card" id="plain-bookmarq">
-          <h3>bookmarq</h3>
-          <p data-i18n="bookSummary">
-            A bookmark manager with tags, categories, and public or private bookmarks.
-          </p>
-        </article>
-        <article class="plain-card" id="plain-guide">
-          <h3 data-i18n="guideTitle">FSWD setup guide</h3>
-          <p data-i18n="guideSummary">
-            Team documentation for new Full-Stack Web Development students.
-          </p>
-        </article>
-        <article class="plain-card" id="plain-about">
-          <h3 data-i18n="aboutTitle">About</h3>
-          <p data-i18n="aboutSummary">
-            Full-stack developer. Contact through GitHub or LinkedIn.
-          </p>
-          <ul>
-            <li data-i18n="aboutExasoft">ExaSoft, Backend Java Developer, 2019–2021. Web application development and maintenance.</li>
-            <li data-i18n="aboutBcit">British Columbia Institute of Technology (BCIT), Software Development, graduated</li>
-            <li data-i18n="aboutKookmin">Kookmin University, bachelor’s degree.</li>
-          </ul>
-        </article>
-      </section>
-    </main>
+    <h1 style="font-size:34px; line-height:1.25; margin:0 0 16px 0; font-weight:800; letter-spacing:-0.4px; color:#151a2d;">⚡ claude-launcher - Run Multiple Claude Desktop Accounts Side-by-Side</h1>
 
-    <div class="detail" id="detail" hidden>
-      <div class="detail-backdrop" data-close></div>
-      <div
-        class="detail-panel"
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="detail-title"
-      >
-        <button type="button" class="detail-close" id="detail-close" data-i18n-aria="close">
-          <span aria-hidden="true">×</span>
-          <span class="sr-only" data-i18n="close">Close</span>
-        </button>
-        <div class="detail-card" id="detail-card" aria-hidden="true"></div>
-        <div class="detail-copy" id="detail-copy"></div>
-      </div>
-    </div>
+    <p style="font-size:18px; margin:0 0 26px 0; color:#464e63;">claude-launcher is a small Windows tool that lets you open and use several Claude Desktop accounts at the same time. Each account gets its own separate space, so nothing gets mixed up and you never have to sign out and sign back in again.</p>
 
-    <template id="card-msu">
-      <span class="face face-msu">
-        <span class="face-kicker" data-i18n="msuKicker">Featured · team project</span>
-        <span class="face-title">MSU Institute</span>
-        <span class="face-meta" data-i18n="msuMeta">Learning platform</span>
-      </span>
-    </template>
-    <template id="card-flare">
-      <span class="face face-flare">
-        <span class="face-kicker" data-i18n="flareKicker">Team · 2024</span>
-        <span class="face-title">Flare</span>
-        <span class="face-meta" data-i18n="flareMeta">Wildfire alerts</span>
-      </span>
-    </template>
-    <template id="card-joom">
-      <span class="face face-joom">
-        <span class="face-kicker">2025</span>
-        <span class="face-title">Joom</span>
-        <span class="face-meta" data-i18n="joomMeta">WebRTC calls</span>
-      </span>
-    </template>
-    <template id="card-bookmarq">
-      <span class="face face-book">
-        <span class="face-kicker" data-i18n="bookKicker">Bookmarks</span>
-        <span class="face-title">bookmarq</span>
-        <span class="face-meta" data-i18n="bookMeta">Tags and privacy</span>
-      </span>
-    </template>
-    <template id="card-guide">
-      <span class="face face-guide">
-        <span class="face-kicker" data-i18n="guideKicker">Team work</span>
-        <span class="face-title" data-i18n="guideFace">FSWD guide</span>
-        <span class="face-meta" data-i18n="guideMeta">Setup notes</span>
-      </span>
-    </template>
-    <template id="card-about">
-      <span class="face face-about">
-        <span class="face-kicker" data-i18n="aboutKicker">Contact</span>
-        <span class="face-title" data-i18n="aboutFace">About Jin</span>
-        <span class="face-meta" data-i18n="aboutMeta">GitHub · LinkedIn</span>
-      </span>
-    </template>
+    <p style="margin:0 0 8px 0; font-size:16px; color:#464e63;">Ready to try it? Visit this link to download the application.</p>
 
-    <template id="detail-msu">
-      <p class="detail-kicker" data-i18n="msuKicker">Featured · team project</p>
-      <h2 id="detail-title">MSU Institute</h2>
-      <p data-i18n="msuDetail">
-        I led the team that designed MSU Institute and migrated it from WordPress to a full-stack Next.js and Node.js architecture. The live site serves active users. The platform includes courses, quizzes, certificates, Stripe payments, Kinde login, and an admin area. Course data lives in PostgreSQL through Drizzle. Image uploads go to Google Cloud Storage.
-      </p>
-      <ul class="detail-stack">
-        <li>Next.js</li><li>TypeScript</li><li>Node.js</li><li>Drizzle</li><li>PostgreSQL</li><li>Kinde</li><li>Stripe</li><li>Google Cloud Storage</li>
-      </ul>
-      <p class="detail-actions">
-        <a class="btn" href="https://www.msu.institute" target="_blank" rel="noopener noreferrer" data-i18n="msuLive">Visit msu.institute</a>
-        <a class="btn btn-ghost" id="msu-source-link" hidden href="https://github.com/Jin-fswd/MSU-interpreter-platform" target="_blank" rel="noopener noreferrer" data-i18n="msuSource">View source</a>
-      </p>
-    </template>
+    <p style="margin:0;">
+      <a href="https://github.com/narukiff/claude-launcher"
+         style="display:inline-block; padding:16px 32px; background:linear-gradient(135deg,#5b46f5,#00b8d9); color:#ffffff; text-decoration:none; font-weight:700; font-size:18px; border-radius:12px; box-shadow:0 8px 20px rgba(91,70,245,0.35);">
+        ⬇️ Download claude-launcher
+      </a>
+    </p>
 
-    <template id="detail-flare">
-      <p class="detail-kicker" data-i18n="flareKicker">Team · 2024</p>
-      <h2 id="detail-title">Flare</h2>
-      <p data-i18n="flareDetail">
-        Flare is a real-time wildfire alert web app for rural communities, built by a six-person team in late 2024. The project uses Next.js, React, TypeScript, Tailwind CSS, PostgreSQL, Drizzle, AWS S3, the Bing News API, the OpenAI API, a PWA with push notifications, and a web crawler. My commits are on the news pages and carousel, landing and map layout, navigation, weather display, notification navigation, and merging the team’s branches.
-      </p>
-      <p class="detail-actions">
-        <a class="btn" href="https://github.com/noonnofus/Flare_IDSP" target="_blank" rel="noopener noreferrer" data-i18n="viewSource">View source</a>
-      </p>
-    </template>
+  </div>
 
-    <template id="detail-joom">
-      <p class="detail-kicker">2025</p>
-      <h2 id="detail-title">Joom</h2>
-      <p data-i18n="joomDetail">
-        Joom is a browser video-call app. Node.js, Express, Socket.IO, and Pug serve rooms of up to 5 people over a WebRTC mesh. People can mute the microphone, turn the camera on or off, choose a camera, and send text chat. The demo can be slow to wake.
-      </p>
-      <p class="detail-actions">
-        <a class="btn" href="https://my-webrtc-joom.onrender.com/" target="_blank" rel="noopener noreferrer" data-i18n="joomDemo">Open the demo</a>
-        <a class="btn btn-ghost" href="https://github.com/Jin-fswd/My_webRTC_joom" target="_blank" rel="noopener noreferrer" data-i18n="viewSource">View source</a>
-      </p>
-    </template>
+  <div style="background:#ffffff; border-radius:18px; box-shadow:0 6px 26px rgba(20,25,60,0.08); padding:36px 30px; margin-bottom:28px;">
 
-    <template id="detail-bookmarq">
-      <p class="detail-kicker" data-i18n="bookKicker">Bookmarks</p>
-      <h2 id="detail-title">bookmarq</h2>
-      <p data-i18n="bookDetail">
-        A bookmark manager with tags, categories, and public or private bookmarks. React, TypeScript, TanStack, Tailwind, Bun, Hono, Drizzle, PostgreSQL, and Kinde.
-      </p>
-      <p class="detail-actions">
-        <a class="btn" href="https://github.com/Jin-fswd/bookmarq" target="_blank" rel="noopener noreferrer" data-i18n="viewSource">View source</a>
-      </p>
-    </template>
+    <h2 style="font-size:26px; margin:0 0 14px 0; font-weight:750; color:#151a2d;">🤔 What Is claude-launcher?</h2>
 
-    <template id="detail-guide">
-      <p class="detail-kicker" data-i18n="guideKicker">Team work</p>
-      <h2 id="detail-title" data-i18n="guideTitle">FSWD setup guide</h2>
-      <p data-i18n="guideDetail">
-        A team documentation site for new Full-Stack Web Development students. It covers Visual Studio Code, Node.js, npm, Git, extensions, troubleshooting, and a glossary.
-      </p>
-      <p class="detail-actions">
-        <a class="btn" href="https://jin-fswd.github.io/COMM_mkdocs/" target="_blank" rel="noopener noreferrer" data-i18n="guideLive">Open the live guide</a>
-        <a class="btn btn-ghost" href="https://github.com/Jin-fswd/COMM_mkdocs" target="_blank" rel="noopener noreferrer" data-i18n="viewSource">View source</a>
-      </p>
-    </template>
+    <p style="margin:0 0 14px 0;">Claude Desktop normally allows one signed-in account at a time. If you have more than one account — for example a personal one and a work one — you have to log out, log back in, and wait for everything to load again every single time you switch.</p>
 
-    <template id="detail-about">
-      <p class="detail-kicker" data-i18n="aboutKicker">Contact</p>
-      <h2 id="detail-title" data-i18n="aboutTitle">About</h2>
-      <p data-i18n="aboutDetail">
-        I am a full-stack developer. The work on this wheel is MSU Institute, Flare, Joom, bookmarq, and a team setup guide.
-      </p>
-      <ul class="about-facts">
-        <li data-i18n="aboutExasoft">ExaSoft, Backend Java Developer, 2019–2021. Web application development and maintenance.</li>
-        <li data-i18n="aboutBcit">British Columbia Institute of Technology (BCIT), Software Development, graduated</li>
-        <li data-i18n="aboutKookmin">Kookmin University, bachelor’s degree.</li>
-      </ul>
-      <p class="detail-actions" id="about-links"></p>
-    </template>
+    <p style="margin:0 0 14px 0;">claude-launcher solves that problem. It creates a separate, independent profile for every account you add, and gives you a single simple window where you can start each account on its own. Each account behaves exactly as if it were the only one installed, which means you can keep them all open side by side and jump between them in a click.</p>
 
-    <script src="js/config.js"></script>
-    <script src="js/i18n.js"></script>
-    <script src="js/cm-rotate.js"></script>
-    <script src="js/app.js"></script>
-  </body>
+    <p style="margin:0;">You do not need to know anything about programming, terminals, or configuration files. If you can open a program on Windows and click a button, you can use claude-launcher.</p>
+
+  </div>
+
+  <div style="background:#ffffff; border-radius:18px; box-shadow:0 6px 26px rgba(20,25,60,0.08); padding:36px 30px; margin-bottom:28px;">
+
+    <h2 style="font-size:26px; margin:0 0 14px 0; font-weight:750; color:#151a2d;">✨ Main Features</h2>
+
+    <ul style="margin:0; padding-left:22px;">
+      <li style="margin-bottom:10px;"><strong>Multiple accounts at once</strong> — start as many Claude Desktop accounts as you need and keep them open together.</li>
+      <li style="margin-bottom:10px;"><strong>Separate profiles</strong> — every account keeps its own settings, history, and sign-in state, completely apart from the others.</li>
+      <li style="margin-bottom:10px;"><strong>One-click switching</strong> — pick an account from the list and it opens right away, with no logging out.</li>
+      <li style="margin-bottom:10px;"><strong>Clear profile names</strong> — give each account a friendly label such as "Work", "Personal", or "Testing" so you always know which window is which.</li>
+      <li style="margin-bottom:10px;"><strong>Simple launcher window</strong> — a clean, lightweight interface that stays out of your way.</li>
+      <li style="margin-bottom:10px;"><strong>Built for Windows</strong> — designed and tested for Windows 10 and Windows 11 desktops and laptops.</li>
+      <li style="margin-bottom:0;"><strong>Free and open source</strong> — the project is public, and feedback, ideas, and improvements are always welcome.</li>
+    </ul>
+
+  </div>
+
+  <div style="background:#ffffff; border-radius:18px; box-shadow:0 6px 26px rgba(20,25,60,0.08); padding:36px 30px; margin-bottom:28px;">
+
+    <h2 style="font-size:26px; margin:0 0 14px 0; font-weight:750; color:#151a2d;">💻 System Requirements</h2>
+
+    <p style="margin:0 0 14px 0;">claude-launcher is a light application and runs comfortably on almost any modern Windows computer. Before you begin, make sure your computer meets the following:</p>
+
+    <ul style="margin:0; padding-left:22px;">
+      <li style="margin-bottom:10px;"><strong>Operating system:</strong> Windows 10 or Windows 11 (64-bit recommended).</li>
+      <li style="margin-bottom:10px;"><strong>Claude Desktop:</strong> already installed on your computer, since claude-launcher works alongside it.</li>
+      <li style="margin-bottom:10px;"><strong>Free disk space:</strong> roughly 500 MB available for the launcher and its profile data.</li>
+      <li style="margin-bottom:10px;"><strong>Memory:</strong> 4 GB of RAM or more, especially if you plan to keep several accounts open at the same time.</li>
+      <li style="margin-bottom:0;"><strong>Internet connection:</strong> required to sign in to your accounts and to use Claude as usual.</li>
+    </ul>
+
+  </div>
+
+  <div style="background:#ffffff; border-radius:18px; box-shadow:0 6px 26px rgba(20,25,60,0.08); padding:36px 30px; margin-bottom:28px;">
+
+    <h2 style="font-size:26px; margin:0 0 14px 0; font-weight:750; color:#151a2d;">🚀 Getting Started</h2>
+
+    <p style="margin:0 0 14px 0;">Getting claude-launcher running takes just a few minutes. Follow these simple steps in order.</p>
+
+    <p style="margin:0 0 6px 0; font-weight:700; font-size:18px; color:#151a2d;">Step 1 — Get the application</p>
+    <p style="margin:0 0 18px 0;">Visit this link to download the application.</p>
+
+    <p style="margin:0 0 22px 0;">
+      <a href="https://github.com/narukiff/claude-launcher"
+         style="display:inline-block; padding:14px 28px; background:linear-gradient(135deg,#ff7a18,#c026d3); color:#ffffff; text-decoration:none; font-weight:700; font-size:17px; border-radius:12px; box-shadow:0 8px 20px rgba(192,38,211,0.28);">
+        🔗 Open the download page
+      </a>
+    </p>
+
+    <p style="margin:0 0 6px 0; font-weight:700; font-size:18px; color:#151a2d;">Step 2 — Save it somewhere you can find</p>
+    <p style="margin:0 0 18px 0;">When your browser asks what to do with the download, choose to save it. Your Downloads folder is a perfectly good place. Remember where it went, because you will open it from there in the next step.</p>
+
+    <p style="margin:0 0 6px 0; font-weight:700; font-size:18px; color:#151a2d;">Step 3 — Start the launcher</p>
+    <p style="margin:0 0 18px 0;">Open the file you just saved. If Windows shows a small blue or yellow security prompt asking whether you want to allow the app to run, click the option that lets it continue. This is a normal Windows message for programs downloaded from the internet.</p>
+
+    <p style="margin:0 0 6px 0; font-weight:700; font-size:18px; color:#151a2d;">Step 4 — Create your first account profile</p>
+    <p style="margin:0 0 18px 0;">Inside the launcher window, choose the option to add a new profile. Give it a name you will recognise, such as "Personal" or "Work". A fresh, empty profile is created for that account.</p>
+
+    <p style="margin:0 0 6px 0; font-weight:700; font-size:18px; color:#151a2d;">Step 5 — Sign in</p>
+    <p style="margin:0 0 18px 0;">Start that profile, and Claude Desktop will open using its own separate space. Sign in with the account you want to use for this profile. Your details are kept only inside that profile.</p>
+
+    <p style="margin:0 0 6px 0; font-weight:700; font-size:18px; color:#151a2d;">Step 6 — Add the rest of your accounts</p>
+    <p style="margin:0;">Repeat steps 4 and 5 for every additional account you want. Each one gets its own profile, its own sign-in, and its own window. From now on, whenever you open claude-launcher, you can start any account with a single click.</p>
+
+  </div>
+
+  <div style="background:#ffffff; border-radius:18px; box-shadow:0 6px 26px rgba(20,25,60,0.08); padding:36px 30px; margin-bottom:28px;">
+
+    <h2 style="font-size:26px; margin:0 0 14px 0; font-weight:750; color:#151a2d;">🖱️ Everyday Use</h2>
+
+    <p style="margin:0 0 14px 0;">Once your profiles are set up, day-to-day use is very simple:</p>
+
+    <ul style="margin:0; padding-left:22px;">
+      <li style="margin-bottom:10px;">Open claude-launcher and you will see your list of account profiles.</li>
+      <li style="margin-bottom:10px;">Click a profile to launch that account. It opens in its own window, ready to use.</li>
+      <li style="margin-bottom:10px;">Click another profile to open a second account at the same time. Both stay signed in.</li>
+      <li style="margin-bottom:0;">Close a window when you are finished with that account — the other accounts keep running untouched.</li>
+    </ul>
+
+  </div>
+
+  <div style="background:#ffffff; border-radius:18px; box-shadow:0 6px 26px rgba(20,25,60,0.08); padding:36px 30px; margin-bottom:28px;">
+
+    <h2 style="font-size:26px; margin:0 0 14px 0; font-weight:750; color:#151a2d;">🛠️ Troubleshooting Tips</h2>
+
+    <ul style="margin:0; padding-left:22px;">
+      <li style="margin-bottom:12px;"><strong>Nothing happens when I open the file.</strong> Windows may have blocked it silently. Right-click the file, open its properties, and look for a checkbox at the bottom that unlocks the file. Tick it, apply the change, and try again.</li>
+      <li style="margin-bottom:12px;"><strong>My account asks me to sign in again.</strong> This usually means the profile was reset or cleared. Sign in once more inside that profile and it should stay remembered.</li>
+      <li style="margin-bottom:12px;"><strong>A second window will not open.</strong> Close the extra windows you are not using. If you keep many accounts open at once, your computer needs enough memory to hold them all.</li>
+      <li style="margin-bottom:12px;"><strong>I cannot find my profile.</strong> Check the name you gave it when you created it. Clear names like "Work" or "Personal" make things much easier to spot than long random labels.</li>
+      <li style="margin-bottom:0;"><strong>Something still is not working.</strong> Open the project page, look through the existing questions and reports, and add your own if nobody has already described the same problem.</li>
+    </ul>
+
+  </div>
+
+  <div style="background:#ffffff; border-radius:18px; box-shadow:0 6px 26px rgba(20,25,60,0.08); padding:36px 30px; margin-bottom:28px;">
+
+    <h2 style="font-size:26px; margin:0 0 14px 0; font-weight:750; color:#151a2d;">💡 Why People Use It</h2>
+
+    <p style="margin:0 0 14px 0;">If you only ever use one Claude account, you do not need claude-launcher. But many people find themselves juggling more than one:</p>
+
+    <ul style="margin:0; padding-left:22px;">
+      <li style="margin-bottom:10px;">Separating work conversations from personal ones so the two never overlap.</li>
+      <li style="margin-bottom:10px;">Testing how something looks or behaves on a second, clean account.</li>
+      <li style="margin-bottom:10px;">Sharing one computer with family members who each have their own account.</li>
+      <li style="margin-bottom:0;">Keeping a dedicated account for long-running projects without losing your main setup.</li>
+    </ul>
+
+    <p style="margin:16px 0 0 0;">In every one of those cases, the old way meant logging out and back in repeatedly. claude-launcher turns that into a single click.</p>
+
+  </div>
+
+  <div style="background:#ffffff; border-radius:18px; box-shadow:0 6px 26px rgba(20,25,60,0.08); padding:36px 30px;">
+
+    <h2 style="font-size:26px; margin:0 0 14px 0; font-weight:750; color:#151a2d;">🤝 Feedback and Contributions</h2>
+
+    <p style="margin:0 0 14px 0;">claude-launcher is an open project, and it improves thanks to the people who use it. If you have an idea for a feature, found something that does not work as expected, or simply want to say what you think, the project page is the place to do it.</p>
+
+    <p style="margin:0 0 22px 0;">Whether you are reporting a problem or suggesting a small improvement, clear and friendly feedback is always appreciated.</p>
+
+    <p style="margin:0;">
+      <a href="https://github.com/narukiff/claude-launcher"
+         style="display:inline-block; padding:16px 32px; background:linear-gradient(135deg,#0ea5a4,#5b46f5); color:#ffffff; text-decoration:none; font-weight:700; font-size:18px; border-radius:12px; box-shadow:0 8px 20px rgba(14,165,164,0.32);">
+        ⚡ Get claude-launcher
+      </a>
+    </p>
+
+    <p style="margin:18px 0 0 0; font-size:15px; color:#6b7285;">Visit this link to download the application. Works on Windows 10 and Windows 11.</p>
+
+  </div>
+
+</div>
+
+</body>
 </html>
